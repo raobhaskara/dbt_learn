@@ -2,8 +2,6 @@ with daily_weather as (
 
 select date(time) as daily_weather,weather, 
 temp,humidity,pressure,clouds from {{ source('demo', 'weather') }} 
-limit 100
-
 ),
 daily_weather_agg as ( 
 
